@@ -13,5 +13,5 @@
 * [Exploring the Singleton Design Pattern](https://msdn.microsoft.com/en-us/library/ee817670.aspx)
 * [Implementing Singleton in C#](https://msdn.microsoft.com/en-us/library/ff650316.aspx)
 * [ A Singleton Template Class](http://www.codeproject.com/Articles/3819/A-Singleton-Template-Class)
-
-
+* [ C++ Design Pattern: What is a Singleton class? ](http://forums.codeguru.com/showthread.php?344782-C-Design-Pattern-What-is-a-Singleton-class)
+* [C++ templated singleton class - properly destroyed?](http://codereview.stackexchange.com/questions/13615/c-templated-singleton-class-properly-destroyed)
