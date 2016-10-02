@@ -1,4 +1,8 @@
-#Singleton 
+#Singleton pattern
+
+
+* ___[Design Patterns - Singleton Pattern ](http://www.bogotobogo.com/DesignPatterns/singleton.php)___
+
 * [Singleton: How should it be used](http://stackoverflow.com/questions/86582/singleton-how-should-it-be-used)
 * [Singletons: good design or a crutch?](http://stackoverflow.com/questions/11831/singletons-good-design-or-a-crutch)
 * [C++ Singleton design pattern](http://stackoverflow.com/questions/1008019/c-singleton-design-pattern/1008289#1008289)
@@ -16,6 +20,4 @@
 * [ C++ Design Pattern: What is a Singleton class? ](http://forums.codeguru.com/showthread.php?344782-C-Design-Pattern-What-is-a-Singleton-class)
 * [C++ templated singleton class - properly destroyed?](http://codereview.stackexchange.com/questions/13615/c-templated-singleton-class-properly-destroyed)
 
-
-* __[Design Patterns - Singleton Pattern ](http://www.bogotobogo.com/DesignPatterns/singleton.php)__
 
