@@ -15,3 +15,7 @@
 * [ A Singleton Template Class](http://www.codeproject.com/Articles/3819/A-Singleton-Template-Class)
 * [ C++ Design Pattern: What is a Singleton class? ](http://forums.codeguru.com/showthread.php?344782-C-Design-Pattern-What-is-a-Singleton-class)
 * [C++ templated singleton class - properly destroyed?](http://codereview.stackexchange.com/questions/13615/c-templated-singleton-class-properly-destroyed)
+
+
+* __[Design Patterns - Singleton Pattern ](http://www.bogotobogo.com/DesignPatterns/singleton.php)__
+
